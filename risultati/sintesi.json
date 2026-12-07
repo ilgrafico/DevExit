@@ -1,0 +1,1830 @@
+{
+  "public-apis": {
+    "folder": "public-apis_public-apis_metodo12_metodo13_metodo14_metodo15",
+    "repository": "public-apis/public-apis",
+    "observed_until": "2026-10-08T17:19:00Z",
+    "method_version": "1.5.0",
+    "code_sha256": "ca3487db6d34c850d73f1a4334c980d4160f52ad158ddffbd7411e88680247dd",
+    "data_counts": {
+      "commits": 5944,
+      "messages": 16391,
+      "prs": 6155,
+      "actors": 5690,
+      "authors_in_results": 5690,
+      "pr_texts": 14179
+    },
+    "message_kinds": {
+      "issue": 961,
+      "pull_request": 6155,
+      "issue_comment": 6101,
+      "review_comment": 720,
+      "review": 2454
+    },
+    "commit_date_range": [
+      "2016-03-20T23:49:43Z",
+      "2026-10-05T22:52:00Z"
+    ],
+    "classifications": {
+      "fuori_coorte_senza_commit": 3762,
+      "storia_insufficiente": 1663,
+      "inattivo_causa_non_determinabile": 17,
+      "candidato_abbandono_con_segnali_negativi": 1,
+      "attivo_in_altre_attivita": 1,
+      "escluso_bot": 3,
+      "nessun_segnale_combinato": 2,
+      "non_valutabile_identita": 241
+    },
+    "assessment_statuses": {
+      "not_evaluable": 5669,
+      "provisional_incomplete_reviews": 18,
+      "determinate_with_incomplete_review_evidence": 3
+    },
+    "admitted": 21,
+    "history_sufficient": 22,
+    "identity_coverage": 0.9295087483176312,
+    "project_dormant": false,
+    "sentiment_counts": {
+      "ok": 12169,
+      "too_short": 3800,
+      "language_uncertain_or_non_en": 323,
+      "too_long": 34,
+      "bot": 65
+    },
+    "pr_sentiment_counts": {
+      "ok": 10686,
+      "language_uncertain_or_non_en": 235,
+      "too_short": 3183,
+      "bot": 65,
+      "too_long": 10
+    },
+    "sentiment_labels": {
+      "positive": 4052,
+      "neutral": 7686,
+      "negative": 431
+    },
+    "sentiment_model": {
+      "backend": "codebert_pretrained_se",
+      "model_id": "aieng-lab/codebert-base_sentiment",
+      "model_revision": "247c47235beeb79b7cdcf8cd991215d39acf938c",
+      "model_url": "https://huggingface.co/aieng-lab/codebert-base_sentiment/tree/247c47235beeb79b7cdcf8cd991215d39acf938c",
+      "model_manifest_sha256": "bb670cefcc537f51c5c50bd9e26ee763d8e9a5832e920104680b913510df1c54",
+      "label_mapping_source": "https://github.com/aieng-lab/senlp-benchmark/blob/e68fdc77c2a6ec301586fb9cb5bb5dd790832929/datasets/evaluation/sentiment/sentiment.ipynb",
+      "label_mapping": {
+        "0": "negative",
+        "1": "neutral",
+        "2": "positive"
+      },
+      "license": "MIT",
+      "authors": [
+        "Fabian C. Peña",
+        "Steffen Herbold"
+      ],
+      "architecture": "RobertaForSequenceClassification (CodeBERT)",
+      "source_weights_dtype": "bfloat16",
+      "inference_dtype": "float32",
+      "device": "cpu",
+      "batch_size": 4,
+      "maximum_tokens": 512,
+      "preprocessing": "clean_markdown_english_min5_skip_over512_v1",
+      "minimum_words": 5,
+      "language": "en",
+      "minimum_language_confidence": 0.8,
+      "oversized_text_policy": "not_scored; never silently truncate",
+      "local_training": false,
+      "training_overlap_check": "unknown_for_external_checkpoint",
+      "test_report": null,
+      "dataset": "External pretrained SE sentiment checkpoint; see authors' replication kit",
+      "versions": {
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.1",
+        "tokenizers": "0.22.2",
+        "safetensors": "0.6.2",
+        "huggingface-hub": "0.36.2",
+        "langid": "1.1.6"
+      },
+      "limitations": "This is a published CodeBERT SE sentiment checkpoint, not SA4SE/BERT-CP. Training overlap with the target repository has not been verified. No held-out performance on the target project or probability calibration is claimed. Softmax scores describe text sentiment, never the probability of rage quitting."
+    },
+    "annotation_count": 0,
+    "candidates": [
+      {
+        "actor": "gh:15134885",
+        "login": "davemachado",
+        "name": "",
+        "commits": 683,
+        "messages": 810,
+        "last_commit": "2019-01-27T18:53:33Z",
+        "last_activity": "2019-07-05T20:25:00Z",
+        "commit_gap_days": 2810.9343,
+        "all_activity_gap_days": 2651.8708,
+        "cadence": {
+          "eligible": true,
+          "eligible_reason": "Storia osservata sufficiente per la valutazione della frequenza.",
+          "requirements": {
+            "min_active_days": 5,
+            "min_span_days": 90,
+            "min_active_months": 3
+          },
+          "history_active_days": 192,
+          "history_span_days": 831,
+          "history_active_months": 23,
+          "active_days": 33,
+          "span_days": 365,
+          "active_months": 9,
+          "baseline_source": "recent365",
+          "baseline_window_days": 365,
+          "baseline_start": "2018-01-27T00:00:00Z",
+          "baseline_end": "2019-01-27T00:00:00Z",
+          "baseline_reason": "La finestra personale recente soddisfa i requisiti della frequenza.",
+          "recent_profile_sufficient": true,
+          "recent_profile": {
+            "active_days": 33,
+            "span_days": 365,
+            "active_months": 9,
+            "sufficient": true
+          },
+          "cadence_supported": true,
+          "baseline_gap_samples": 32,
+          "baseline_completed_gaps_days": [
+            1,
+            3,
+            2,
+            1,
+            1,
+            6,
+            2,
+            1,
+            10,
+            1,
+            6,
+            5,
+            4,
+            1,
+            6,
+            6,
+            5,
+            3,
+            9,
+            1,
+            3,
+            5,
+            2,
+            9,
+            5,
+            1,
+            14,
+            11,
+            55,
+            18,
+            29,
+            139
+          ],
+          "median_gap": 5.0,
+          "p90_gap": 17.60000000000001,
+          "recent_gap_ratio": 5.8,
+          "absence_threshold": 90,
+          "warning_threshold": 30.0
+        },
+        "classification": "candidato_abbandono_con_segnali_negativi",
+        "assessment_status": "provisional_incomplete_reviews",
+        "heuristics": {
+          "H1": {
+            "available": true,
+            "triggered": true,
+            "reason": "Pausa superiore alla soglia personale per il mese corrente.",
+            "metrics": {
+              "month": 10,
+              "std_multiplier": 1.0,
+              "minimum_years": 2,
+              "minimum_gaps": 3,
+              "comparable_years": [
+                2017,
+                2018
+              ],
+              "completed_gap_samples": 20,
+              "mean_intercommit_days": 1.219449654474856,
+              "current_commit_gap_days": 2810.9343402777777,
+              "historical_max_gap_days": 139,
+              "historical_gap_std_days": 30.734003113301416,
+              "absence_threshold_days": 169.7340031133014,
+              "sample_definition": "completed_daily_gaps_intersecting_comparable_month"
+            }
+          },
+          "H2": {
+            "available": false,
+            "triggered": null,
+            "reason": "Troppi pochi commit nella finestra precedente per stimare un calo.",
+            "metrics": {
+              "window_days": 30,
+              "recent_commits": 0,
+              "previous_commits": 0,
+              "raw_drop_fraction": null,
+              "minimum_prior_commits": 5,
+              "drop_threshold": 0.5,
+              "baseline_end": "2026-08-09T17:19:00Z",
+              "comparable_years_by_month": {
+                "8": [
+                  2017,
+                  2018
+                ],
+                "9": [
+                  2017,
+                  2018
+                ],
+                "10": [
+                  2017,
+                  2018
+                ]
+              },
+              "expected_previous_commits": 33.357625074671446,
+              "expected_recent_commits": 27.04110924432497
+            }
+          },
+          "H3": {
+            "available": true,
+            "triggered": true,
+            "reason": "Ultimo testo in una PR, senza sostituirlo con un testo precedente se non valutabile.",
+            "metrics": {
+              "threshold": 0.15,
+              "p_negative": 0.6385091543197632,
+              "predicted_label": "negative",
+              "p_neutral": 0.02395889349281788,
+              "p_positive": 0.3375319838523865,
+              "message_at": "2019-07-05T20:25:00Z",
+              "age_at_anchor_days": 0.0,
+              "url": "https://github.com/public-apis/public-apis/pull/872#issuecomment-508855228"
+            }
+          },
+          "H4": {
+            "available": false,
+            "triggered": null,
+            "reason": "Servono tutti i messaggi richiesti, in ordine, e un sentiment utilizzabile per ciascuno; la sequenza osservata non soddisfa questi requisiti.",
+            "metrics": {
+              "anchor": "2019-07-05T20:25:00Z",
+              "messages": 9,
+              "required_messages": 9,
+              "coverage": 0.3333333333333333,
+              "rolling_window": 3,
+              "stable_windows_required": 2,
+              "negative_means": [],
+              "latest_message_at": "2019-07-05T20:25:00Z",
+              "last_window_start_at": "2019-02-18T17:27:21Z",
+              "last_window_age_days": 137.12336805555555,
+              "delta": null,
+              "delta_threshold": 0.2,
+              "negative_threshold": 0.6,
+              "max_age_days": 180
+            }
+          },
+          "H5": {
+            "available": false,
+            "triggered": null,
+            "reason": "Pochi commit recenti per valutare l'isolamento durante un'attività tecnica consistente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2019-07-05T20:25:00Z",
+              "observation_at": "2026-10-08T17:19:00Z",
+              "anchor_determinable": false,
+              "window_start": "2019-06-05T20:25:00Z",
+              "window_end": "2019-07-05T20:25:00Z",
+              "window_days": 30,
+              "recent_commits": 0,
+              "outgoing_pr_communications": 1,
+              "mature_recent_prs": 0,
+              "unresponded_recent_prs": 0,
+              "unresponded_recent_share": null,
+              "low_outgoing": true,
+              "isolated_prs": false,
+              "min_commits": 5,
+              "max_outgoing": 2,
+              "min_prs": 3,
+              "unresponded_threshold": 0.5
+            }
+          },
+          "H6": {
+            "available": false,
+            "triggered": null,
+            "reason": "PR mature insufficienti per stimare il tempo di risposta o le quote di mancata risposta.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2019-07-05T20:25:00Z",
+              "observation_at": "2026-10-08T17:19:00Z",
+              "anchor_determinable": false,
+              "window_start": "2019-01-06T20:25:00Z",
+              "window_end": "2019-07-05T20:25:00Z",
+              "min_prs": 3,
+              "immature_prs_excluded": 0,
+              "history_days": 180,
+              "maturity_days": 14,
+              "mature_prs": 0,
+              "unknown_response_prs": 0,
+              "uncertain_pr_states": 0,
+              "unresponded_prs": 0,
+              "unresponded_share": null,
+              "responded_prs": 0,
+              "median_first_response_days": null,
+              "closed_prs": 0,
+              "closed_without_merge": 0,
+              "closed_unmerged_share": null,
+              "slow_response": false,
+              "often_ignored": false,
+              "often_unmerged": false,
+              "first_response_threshold_days": 7,
+              "unresponded_threshold": 0.5,
+              "unmerged_threshold": 0.5
+            }
+          },
+          "H7": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia di interazioni o attività tecnica prima del possibile calo insufficiente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2019-07-05T20:25:00Z",
+              "observation_at": "2026-10-08T17:19:00Z",
+              "anchor_determinable": false,
+              "window_start": "2018-11-07T20:25:00Z",
+              "window_end": "2019-07-05T20:25:00Z",
+              "peak_start": "2019-05-06T20:25:00Z",
+              "peak_end": "2019-06-05T20:25:00Z",
+              "decline_start": "2019-06-05T20:25:00Z",
+              "decline_end": "2019-07-05T20:25:00Z",
+              "min_baseline_incoming": 3,
+              "min_peak_commits": 5,
+              "window_days": 30,
+              "baseline_days": 180,
+              "baseline_incoming": 0,
+              "baseline_incoming_per_window": 0.0,
+              "peak_incoming": 0,
+              "incoming_ratio": null,
+              "peak_window_commits": 0,
+              "recent_commits": 0,
+              "commit_fraction_after_peak": null,
+              "incoming_ratio_threshold": 2.0,
+              "min_peak_incoming": 10,
+              "max_commit_fraction": 0.5
+            }
+          }
+        },
+        "social_reference": {
+          "mode": "retrospective",
+          "anchor": "2019-07-05T20:25:00Z",
+          "observed_until": "2026-10-08T17:19:00Z",
+          "anchor_determinable": false,
+          "recent_start_exclusive": "2019-06-05T20:25:00Z",
+          "recent_end_inclusive": "2019-07-05T20:25:00Z",
+          "overload_peak_start_exclusive": "2019-05-06T20:25:00Z",
+          "overload_peak_end_inclusive": "2019-06-05T20:25:00Z",
+          "overload_baseline_start_exclusive": "2018-11-07T20:25:00Z",
+          "overload_baseline_end_inclusive": "2019-05-06T20:25:00Z",
+          "pr_history_start_exclusive": "2019-01-06T20:25:00Z",
+          "response_observation_end": "2019-07-05T20:25:00Z",
+          "response_policy": "Only responses by anchor; PR age must be at least maturity_days. Later responses and immature PRs cannot prove silence at the anchor.",
+          "h7_policy": "Peak and decline precede anchor; current absence is not counted again."
+        },
+        "evidence": [
+          {
+            "id": "issue_comment:464818411",
+            "at": "2019-02-18T17:24:22Z",
+            "url": "https://github.com/public-apis/public-apis/pull/872#issuecomment-464818411",
+            "p_negative": 0.04919005557894707,
+            "excerpt": "Hi , we generally look to list single entries per service, even if that service offers multiple datasets. Can you please squash these two in one?"
+          },
+          {
+            "id": "issue_comment:464820714",
+            "at": "2019-02-18T17:31:07Z",
+            "url": "https://github.com/public-apis/public-apis/pull/876#issuecomment-464820714",
+            "p_negative": 0.013182012364268303,
+            "excerpt": "Can you please link to the documentation?"
+          },
+          {
+            "id": "issue_comment:508855228",
+            "at": "2019-07-05T20:25:00Z",
+            "url": "https://github.com/public-apis/public-apis/pull/872#issuecomment-508855228",
+            "p_negative": 0.6385091543197632,
+            "excerpt": "Hi , sorry for the hiatus. Can you please add one link to the entire developer portal? Thanks."
+          }
+        ],
+        "final_message_recent": true,
+        "final_trend_window_recent": false,
+        "review_data_uncertain": true
+      }
+    ],
+    "sensitivity_h3_fixed_other_rules": [
+      {
+        "threshold": 0.15,
+        "candidates": 1,
+        "accounts": [
+          "davemachado"
+        ]
+      },
+      {
+        "threshold": 0.3,
+        "candidates": 1,
+        "accounts": [
+          "davemachado"
+        ]
+      },
+      {
+        "threshold": 0.5,
+        "candidates": 1,
+        "accounts": [
+          "davemachado"
+        ]
+      },
+      {
+        "threshold": 0.7,
+        "candidates": 0,
+        "accounts": []
+      }
+    ],
+    "cohort_baselines": {
+      "recent365": 13,
+      "fullhistory": 8
+    },
+    "heuristics": {
+      "H1": {
+        "available": 7,
+        "active": 6,
+        "not_available": 14
+      },
+      "H2": {
+        "available": 0,
+        "active": 0,
+        "not_available": 21
+      },
+      "H3": {
+        "available": 14,
+        "active": 1,
+        "not_available": 7
+      },
+      "H4": {
+        "available": 1,
+        "active": 0,
+        "not_available": 20
+      },
+      "H5": {
+        "available": 4,
+        "active": 1,
+        "not_available": 17
+      },
+      "H6": {
+        "available": 3,
+        "active": 1,
+        "not_available": 18
+      },
+      "H7": {
+        "available": 0,
+        "active": 0,
+        "not_available": 21
+      }
+    },
+    "artifact_hashes": {
+      "esperimento.json": "25e4d69e7c8a7a4fbc697e1ad2432cb73f0c69b13601edb9066e6ca8c9fbd24b",
+      "03_dataset.json": "6856c7eee4cd99473c12ef8abb1529c67498b64c30c57fe51716388426f2a4aa",
+      "04_tempi.json": "0e06dd658b4ed2f0c7243467db04868258019fb10d5fe5aa2d8bf8be12456b20",
+      "05_sentiment.json": "273099ea9bfba6b198e15d714112ea46931aae12b1318abf820b1703aa9c01c3",
+      "06_interazioni.json": "c5599d84128cf5215e2d38bdbaa506510a902d1c87bf8b0e88202a50e328153a",
+      "07_risultati.json": "68548ae400c745c4640ab97dbfab51c9d78cb6d9d23bf47a26cd4288c0cd3bb3"
+    },
+    "parameters": {
+      "history_days": 365,
+      "min_active_days": 5,
+      "min_history_span": 90,
+      "min_absence": 90,
+      "gap_multiplier": 3.0,
+      "slowdown_ratio": 2.0,
+      "recent_days": 30,
+      "min_identity_coverage": 0.8,
+      "season_min_years": 2,
+      "seasonal_gap_min_samples": 3,
+      "seasonal_std_multiplier": 1.0,
+      "slowdown_window_days": 30,
+      "slowdown_min_prior_commits": 5,
+      "slowdown_drop_fraction": 0.5,
+      "social_window_days": 30,
+      "social_baseline_days": 180,
+      "social_pr_history_days": 180,
+      "social_min_commits": 5,
+      "social_max_outgoing": 2,
+      "social_min_prs": 3,
+      "social_response_delay_days": 7,
+      "social_ignore_days": 14,
+      "social_ignored_share": 0.5,
+      "social_closed_unmerged_share": 0.5,
+      "social_overload_min_incoming": 10,
+      "social_overload_min_baseline": 3,
+      "social_overload_ratio": 2.0,
+      "social_slowdown_fraction": 0.5,
+      "final_negative_threshold": 0.15,
+      "trend_messages": 9,
+      "trend_window": 3,
+      "trend_delta": 0.2,
+      "trend_negative_threshold": 0.6,
+      "trend_stable_windows": 2,
+      "trend_max_age_days": 180
+    },
+    "collection": {
+      "repository": "public-apis/public-apis",
+      "observed_until": "2026-10-08T17:19:00Z",
+      "head_sha": "874e5879d20843f7c2a5822cef4c0752127b3775",
+      "branch": "master",
+      "private": false,
+      "repo_archived": false,
+      "collected_at": "2026-10-08T20:26:08Z",
+      "complete": true,
+      "network_requests": 62,
+      "cache_hits": 0,
+      "time_basis": "committer_date, non data di push; solo storia raggiungibile dallo SHA congelato",
+      "complete_in_declared_scope": false,
+      "complete_except_missing_reviews": true,
+      "review_gaps": [
+        {
+          "pr_number": 6357,
+          "endpoint": "https://api.github.com/repos/public-apis/public-apis/pulls/6357/reviews?per_page=100",
+          "http_status": 404,
+          "failed_page": 1,
+          "recorded_at": "2026-10-08T20:11:20Z",
+          "possible_start": "2026-06-19T17:51:37Z",
+          "possible_end": "2026-10-08T17:19:00Z",
+          "unknown_reviewers": true,
+          "html_url": "https://github.com/public-apis/public-apis/pull/6357"
+        },
+        {
+          "pr_number": 6358,
+          "endpoint": "https://api.github.com/repos/public-apis/public-apis/pulls/6358/reviews?per_page=100",
+          "http_status": 404,
+          "failed_page": 1,
+          "recorded_at": "2026-10-08T20:11:27Z",
+          "possible_start": "2026-06-19T17:51:39Z",
+          "possible_end": "2026-10-08T17:19:00Z",
+          "unknown_reviewers": true,
+          "html_url": "https://github.com/public-apis/public-apis/pull/6358"
+        },
+        {
+          "pr_number": 7376,
+          "endpoint": "https://api.github.com/repos/public-apis/public-apis/pulls/7376/reviews?per_page=100",
+          "http_status": 404,
+          "failed_page": 1,
+          "recorded_at": "2026-10-08T20:21:21Z",
+          "possible_start": "2026-09-15T03:02:13Z",
+          "possible_end": "2026-10-08T17:19:00Z",
+          "unknown_reviewers": true,
+          "html_url": "https://github.com/public-apis/public-apis/pull/7376"
+        },
+        {
+          "pr_number": 7513,
+          "endpoint": "https://api.github.com/repos/public-apis/public-apis/pulls/7513/reviews?per_page=100",
+          "http_status": 404,
+          "failed_page": 1,
+          "recorded_at": "2026-10-08T20:22:49Z",
+          "possible_start": "2026-09-25T15:47:42Z",
+          "possible_end": "2026-10-08T17:19:00Z",
+          "unknown_reviewers": true,
+          "html_url": "https://github.com/public-apis/public-apis/pull/7513"
+        }
+      ],
+      "review_coverage": {
+        "pull_requests_total": 6155,
+        "pull_requests_complete": 6151,
+        "pull_requests_with_gaps": 4,
+        "known_reviews": 2454,
+        "missing_reviews": null
+      },
+      "unresolved_commits": 419,
+      "deleted_user_artifacts": 18,
+      "reviews": "partial_with_explicit_gaps",
+      "scope": "Commit ramo principale; issue, PR, commenti e review visibili al token",
+      "excluded_channels": [
+        "Discussions",
+        "mailing list",
+        "JIRA",
+        "commit comments",
+        "reactions",
+        "notification/review-request history",
+        "coauthor trailers",
+        "unmerged commits",
+        "deleted/inaccessible artifacts"
+      ],
+      "historical_limit": "Testi modificati dopo T esclusi; riaperture PR e notifiche non ricostruite"
+    }
+  },
+  "yt-dlp": {
+    "folder": "yt-dlp_yt-dlp_gpu_3ed5a66702_metodo15",
+    "repository": "yt-dlp/yt-dlp",
+    "observed_until": "2026-10-08T23:30:11Z",
+    "method_version": "1.5.0",
+    "code_sha256": "ca3487db6d34c850d73f1a4334c980d4160f52ad158ddffbd7411e88680247dd",
+    "data_counts": {
+      "commits": 24009,
+      "messages": 86560,
+      "prs": 4926,
+      "actors": 10562,
+      "authors_in_results": 10562,
+      "pr_texts": 49732
+    },
+    "message_kinds": {
+      "issue": 12133,
+      "pull_request": 4926,
+      "issue_comment": 30000,
+      "review_comment": 23626,
+      "review": 15875
+    },
+    "commit_date_range": [
+      "2008-07-21T21:12:31Z",
+      "2026-09-27T22:09:13Z"
+    ],
+    "classifications": {
+      "fuori_coorte_senza_commit": 8869,
+      "inattivo_causa_non_determinabile": 75,
+      "storia_insufficiente": 1395,
+      "rallentamento_senza_evidenza_testuale": 15,
+      "attivo_in_altre_attivita": 7,
+      "candidato_abbandono_con_segnali_negativi": 3,
+      "escluso_bot": 3,
+      "nessun_segnale_combinato": 9,
+      "non_valutabile_identita": 186
+    },
+    "assessment_statuses": {
+      "not_evaluable": 10453,
+      "determinate": 109
+    },
+    "admitted": 109,
+    "history_sufficient": 123,
+    "identity_coverage": 0.9106168520138281,
+    "project_dormant": false,
+    "sentiment_counts": {
+      "ok": 56797,
+      "too_long": 1305,
+      "language_uncertain_or_non_en": 638,
+      "too_short": 27577,
+      "bot": 243
+    },
+    "pr_sentiment_counts": {
+      "ok": 24401,
+      "too_short": 24615,
+      "too_long": 225,
+      "language_uncertain_or_non_en": 254,
+      "bot": 237
+    },
+    "sentiment_labels": {
+      "neutral": 48458,
+      "negative": 4414,
+      "positive": 3925
+    },
+    "sentiment_model": {
+      "backend": "codebert_pretrained_se",
+      "model_id": "aieng-lab/codebert-base_sentiment",
+      "model_revision": "247c47235beeb79b7cdcf8cd991215d39acf938c",
+      "model_url": "https://huggingface.co/aieng-lab/codebert-base_sentiment/tree/247c47235beeb79b7cdcf8cd991215d39acf938c",
+      "model_manifest_sha256": "bb670cefcc537f51c5c50bd9e26ee763d8e9a5832e920104680b913510df1c54",
+      "label_mapping_source": "https://github.com/aieng-lab/senlp-benchmark/blob/e68fdc77c2a6ec301586fb9cb5bb5dd790832929/datasets/evaluation/sentiment/sentiment.ipynb",
+      "label_mapping": {
+        "0": "negative",
+        "1": "neutral",
+        "2": "positive"
+      },
+      "license": "MIT",
+      "authors": [
+        "Fabian C. Peña",
+        "Steffen Herbold"
+      ],
+      "architecture": "RobertaForSequenceClassification (CodeBERT)",
+      "source_weights_dtype": "bfloat16",
+      "inference_dtype": "float32",
+      "device": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 3080 Ti",
+      "requested_device": "gpu",
+      "batch_size": 16,
+      "maximum_tokens": 512,
+      "cuda_runtime": "12.6",
+      "tf32": false,
+      "inference_sources": {
+        "aef8021044f5a43779ecb9ca80fd64f23e5cc83827575e8c97852931fe6e2f67": {
+          "model": "bb670cefcc537f51c5c50bd9e26ee763d8e9a5832e920104680b913510df1c54",
+          "preprocessing": "clean_markdown_english_min5_skip_over512_v1",
+          "versions": {
+            "torch": "2.8.0+cpu",
+            "transformers": "4.57.1",
+            "tokenizers": "0.22.2",
+            "safetensors": "0.6.2",
+            "huggingface-hub": "0.36.2",
+            "langid": "1.1.6"
+          },
+          "device": "cpu",
+          "dtype": "float32",
+          "batch_size": 4,
+          "legacy_cpu_cache": true
+        },
+        "1476a8237f83dfd5df39f33081b8318fe2ed588ae7753e5d327d3607528b5cea": {
+          "schema": 2,
+          "model": "bb670cefcc537f51c5c50bd9e26ee763d8e9a5832e920104680b913510df1c54",
+          "preprocessing": "clean_markdown_english_min5_skip_over512_v1",
+          "versions": {
+            "torch": "2.8.0+cu126",
+            "transformers": "4.57.1",
+            "tokenizers": "0.22.2",
+            "safetensors": "0.6.2",
+            "huggingface-hub": "0.36.2",
+            "langid": "1.1.6"
+          },
+          "device": "cuda:0",
+          "device_name": "NVIDIA GeForce RTX 3080 Ti",
+          "dtype": "float32",
+          "batch_size": 16,
+          "tf32": false
+        }
+      },
+      "source_message_counts": {
+        "aef8021044f5a43779ecb9ca80fd64f23e5cc83827575e8c97852931fe6e2f67": 3136,
+        "1476a8237f83dfd5df39f33081b8318fe2ed588ae7753e5d327d3607528b5cea": 55604
+      },
+      "cache_hits": 3193,
+      "new_forward_texts": 53631,
+      "cache_reuse_policy": "Reuse verified scores for the same model/preprocessing and package releases, including CPU/CUDA variants. Each result records its source; mixed execution is explicit. Floating-point results may differ slightly across devices or batch sizes.",
+      "preprocessing": "clean_markdown_english_min5_skip_over512_v1",
+      "minimum_words": 5,
+      "language": "en",
+      "minimum_language_confidence": 0.8,
+      "oversized_text_policy": "not_scored; never silently truncate",
+      "local_training": false,
+      "training_overlap_check": "unknown_for_external_checkpoint",
+      "test_report": null,
+      "dataset": "External pretrained SE sentiment checkpoint; see authors' replication kit",
+      "versions": {
+        "torch": "2.8.0+cu126",
+        "transformers": "4.57.1",
+        "tokenizers": "0.22.2",
+        "safetensors": "0.6.2",
+        "huggingface-hub": "0.36.2",
+        "langid": "1.1.6"
+      },
+      "limitations": "This is a published CodeBERT SE sentiment checkpoint, not SA4SE/BERT-CP. Training overlap with the target repository has not been verified. No held-out performance on the target project or probability calibration is claimed. Softmax scores describe text sentiment, never the probability of rage quitting."
+    },
+    "annotation_count": 0,
+    "candidates": [
+      {
+        "actor": "gh:159414",
+        "login": "hheimbuerger",
+        "name": "",
+        "commits": 5,
+        "messages": 132,
+        "last_commit": "2023-02-17T08:32:55Z",
+        "last_activity": "2023-04-05T11:08:33Z",
+        "commit_gap_days": 1329.6231,
+        "all_activity_gap_days": 1282.515,
+        "cadence": {
+          "eligible": true,
+          "eligible_reason": "Storia osservata sufficiente per la valutazione della frequenza.",
+          "requirements": {
+            "min_active_days": 5,
+            "min_span_days": 90,
+            "min_active_months": 3
+          },
+          "history_active_days": 5,
+          "history_span_days": 679,
+          "history_active_months": 5,
+          "active_days": 5,
+          "span_days": 679,
+          "active_months": 5,
+          "baseline_source": "fullhistory",
+          "baseline_window_days": 365,
+          "baseline_start": "2021-04-09T00:00:00Z",
+          "baseline_end": "2023-02-17T00:00:00Z",
+          "baseline_reason": "La finestra personale recente non soddisfa i requisiti: si conserva la storia completa.",
+          "recent_profile_sufficient": false,
+          "recent_profile": {
+            "active_days": 2,
+            "span_days": 278,
+            "active_months": 2,
+            "sufficient": false
+          },
+          "cadence_supported": true,
+          "baseline_gap_samples": 4,
+          "baseline_completed_gaps_days": [
+            103,
+            129,
+            169,
+            278
+          ],
+          "median_gap": 149.0,
+          "p90_gap": 245.3,
+          "recent_gap_ratio": null,
+          "absence_threshold": 447.0,
+          "warning_threshold": 245.3
+        },
+        "classification": "candidato_abbandono_con_segnali_negativi",
+        "assessment_status": "determinate",
+        "heuristics": {
+          "H1": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia stagionale insufficiente.",
+            "metrics": {
+              "month": 10,
+              "std_multiplier": 1.0,
+              "minimum_years": 2,
+              "minimum_gaps": 3,
+              "comparable_years": [
+                2021,
+                2022
+              ],
+              "completed_gap_samples": 2,
+              "mean_intercommit_days": 169.71966724537037,
+              "current_commit_gap_days": 1329.6231018518517
+            }
+          },
+          "H2": {
+            "available": false,
+            "triggered": null,
+            "reason": "Troppi pochi commit nella finestra precedente per stimare un calo.",
+            "metrics": {
+              "window_days": 30,
+              "recent_commits": 0,
+              "previous_commits": 0,
+              "raw_drop_fraction": null,
+              "minimum_prior_commits": 5,
+              "drop_threshold": 0.5,
+              "baseline_end": "2026-08-09T23:30:11Z",
+              "comparable_years_by_month": {
+                "8": [
+                  2021,
+                  2022
+                ],
+                "9": [
+                  2021,
+                  2022
+                ],
+                "10": [
+                  2021,
+                  2022
+                ]
+              },
+              "expected_previous_commits": 0.0,
+              "expected_recent_commits": 0.0
+            }
+          },
+          "H3": {
+            "available": true,
+            "triggered": true,
+            "reason": "Ultimo testo in una PR, senza sostituirlo con un testo precedente se non valutabile.",
+            "metrics": {
+              "threshold": 0.15,
+              "p_negative": 0.4184030294418335,
+              "predicted_label": "neutral",
+              "p_neutral": 0.5516379475593567,
+              "p_positive": 0.029959024861454964,
+              "message_at": "2023-04-05T11:08:33Z",
+              "age_at_anchor_days": 0.0,
+              "url": "https://github.com/yt-dlp/yt-dlp/pull/6538#issuecomment-1497309541"
+            }
+          },
+          "H4": {
+            "available": true,
+            "triggered": false,
+            "reason": "Condizioni non soddisfatte: l’aumento è inferiore alla soglia; le medie non crescono in modo coerente; le ultime finestre non sono tutte sopra la soglia negativa.",
+            "metrics": {
+              "anchor": "2023-04-05T11:08:33Z",
+              "messages": 9,
+              "required_messages": 9,
+              "coverage": 1.0,
+              "rolling_window": 3,
+              "stable_windows_required": 2,
+              "negative_means": [
+                0.04388597855965296,
+                0.2785682814816634,
+                0.30422115574280423,
+                0.32121732582648593,
+                0.09565771619478862,
+                0.1106376126408577,
+                0.21442812929550806
+              ],
+              "latest_message_at": "2023-04-05T11:08:33Z",
+              "last_window_start_at": "2023-04-05T11:03:22Z",
+              "last_window_age_days": 0.003599537037037037,
+              "delta": 0.1705421507358551,
+              "delta_threshold": 0.2,
+              "negative_threshold": 0.6,
+              "max_age_days": 180
+            }
+          },
+          "H5": {
+            "available": false,
+            "triggered": null,
+            "reason": "Pochi commit recenti per valutare l'isolamento durante un'attività tecnica consistente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2023-04-05T11:08:33Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2023-03-06T11:08:33Z",
+              "window_end": "2023-04-05T11:08:33Z",
+              "window_days": 30,
+              "recent_commits": 0,
+              "outgoing_pr_communications": 3,
+              "mature_recent_prs": 0,
+              "unresponded_recent_prs": 0,
+              "unresponded_recent_share": null,
+              "low_outgoing": false,
+              "isolated_prs": false,
+              "min_commits": 5,
+              "max_outgoing": 2,
+              "min_prs": 3,
+              "unresponded_threshold": 0.5
+            }
+          },
+          "H6": {
+            "available": false,
+            "triggered": null,
+            "reason": "PR mature insufficienti per stimare il tempo di risposta o le quote di mancata risposta.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2023-04-05T11:08:33Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2022-10-07T11:08:33Z",
+              "window_end": "2023-04-05T11:08:33Z",
+              "min_prs": 3,
+              "immature_prs_excluded": 0,
+              "history_days": 180,
+              "maturity_days": 14,
+              "mature_prs": 1,
+              "unknown_response_prs": 0,
+              "uncertain_pr_states": 0,
+              "unresponded_prs": 0,
+              "unresponded_share": 0.0,
+              "responded_prs": 1,
+              "median_first_response_days": 0.07206018518518519,
+              "closed_prs": 1,
+              "closed_without_merge": 0,
+              "closed_unmerged_share": 0.0,
+              "slow_response": false,
+              "often_ignored": false,
+              "often_unmerged": false,
+              "first_response_threshold_days": 7,
+              "unresponded_threshold": 0.5,
+              "unmerged_threshold": 0.5
+            }
+          },
+          "H7": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia di interazioni o attività tecnica prima del possibile calo insufficiente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2023-04-05T11:08:33Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2022-08-08T11:08:33Z",
+              "window_end": "2023-04-05T11:08:33Z",
+              "peak_start": "2023-02-04T11:08:33Z",
+              "peak_end": "2023-03-06T11:08:33Z",
+              "decline_start": "2023-03-06T11:08:33Z",
+              "decline_end": "2023-04-05T11:08:33Z",
+              "min_baseline_incoming": 3,
+              "min_peak_commits": 5,
+              "window_days": 30,
+              "baseline_days": 180,
+              "baseline_incoming": 6,
+              "baseline_incoming_per_window": 1.0,
+              "peak_incoming": 1,
+              "incoming_ratio": 1.0,
+              "peak_window_commits": 1,
+              "recent_commits": 0,
+              "commit_fraction_after_peak": 0.0,
+              "incoming_ratio_threshold": 2.0,
+              "min_peak_incoming": 10,
+              "max_commit_fraction": 0.5
+            }
+          }
+        },
+        "social_reference": {
+          "mode": "retrospective",
+          "anchor": "2023-04-05T11:08:33Z",
+          "observed_until": "2026-10-08T23:30:11Z",
+          "anchor_determinable": true,
+          "recent_start_exclusive": "2023-03-06T11:08:33Z",
+          "recent_end_inclusive": "2023-04-05T11:08:33Z",
+          "overload_peak_start_exclusive": "2023-02-04T11:08:33Z",
+          "overload_peak_end_inclusive": "2023-03-06T11:08:33Z",
+          "overload_baseline_start_exclusive": "2022-08-08T11:08:33Z",
+          "overload_baseline_end_inclusive": "2023-02-04T11:08:33Z",
+          "pr_history_start_exclusive": "2022-10-07T11:08:33Z",
+          "response_observation_end": "2023-04-05T11:08:33Z",
+          "response_policy": "Only responses by anchor; PR age must be at least maturity_days. Later responses and immature PRs cannot prove silence at the anchor.",
+          "h7_policy": "Peak and decline precede anchor; current absence is not counted again."
+        },
+        "evidence": [
+          {
+            "id": "issue_comment:1410050102",
+            "at": "2023-01-31T09:43:17Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/5979#issuecomment-1410050102",
+            "p_negative": 0.04306095466017723,
+            "excerpt": "With no intention to put additional pressure on you — is there anything I can do to support you in advancing this? Anything I could check, improve or deliver (e.g. test results) to make life easier for you? I could combine the two Nebula PRs, or close both and instead reopen a cleaner, joined one?"
+          },
+          {
+            "id": "issue_comment:1410382135",
+            "at": "2023-01-31T13:43:25Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/5979#issuecomment-1410382135",
+            "p_negative": 0.032554011791944504,
+            "excerpt": "It kinda does, yeah. It's two different branches (on top of each other), and there's two PRs with somewhat outdated titles and descriptions, so... it was just the only thing I could think of to make things easier for you. Ok, no worries. Thanks for your all your hard, highly appreciated work!"
+          },
+          {
+            "id": "issue_comment:1434370203",
+            "at": "2023-02-17T09:27:18Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/5979#issuecomment-1434370203",
+            "p_negative": 0.05604296922683716,
+            "excerpt": "👍 I'll look into and will test your branch right now!"
+          },
+          {
+            "id": "issue_comment:1434456017",
+            "at": "2023-02-17T10:42:32Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/5979#issuecomment-1434456017",
+            "p_negative": 0.7471078634262085,
+            "excerpt": "I took a look and ran some tests, but on the spot, I'm struggling to understand the reasoning behind your changes. As you know, we don't really see eye to eye on code style. 😉 As all the explaining code comments have been removed, and your commit messages are also not really telling much of a story, I don't have much to go by. Given that I only look at this every other month or so, even my own code I cannot remember the reasoning for, without the full documentation. So I'd have to reverse engineer the code, but for that I'd need to take a day, which I don't have right now. Therefore, here are some notes from my tests, but I often don't yet know why this has changed or why it doesn't work anymore and behaves the way it does not. * In the call, you meant to include a path component, to make "
+          },
+          {
+            "id": "issue_comment:1445084221",
+            "at": "2023-02-25T12:18:26Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/6334#issuecomment-1445084221",
+            "p_negative": 0.10951263457536697,
+            "excerpt": "I ran a quick test (downloading a channel) with a subscription token and everything's still A-OK. ✅ That said, I find this approach slightly problematic. By (potentially repeatedly) exploiting their \"first video's on us, then you need a subscription\" policy, we're basically circumventing the requirement for a subscription entirely. Or am I missing something, that allows you to do this only once? (But once per... what?) You mention that \"some Nebula videos can be watched without an account\", but is it really video-specific? Could you link to a video that can _not_ be watched without an account — or even better: create a test case, so we can see what the UI message is and how it will be handled? Admittedly, they didn't put effective measures in place to stop this. So I guess they'll do that "
+          },
+          {
+            "id": "issue_comment:1445192471",
+            "at": "2023-02-25T19:58:41Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/6334#issuecomment-1445192471",
+            "p_negative": 0.10703147947788239,
+            "excerpt": "I think that's a known issue and pukkandan has already started working on it, see You might wanna contribute to that, as opposed to starting over."
+          },
+          {
+            "id": "issue_comment:1497303467",
+            "at": "2023-04-05T11:03:22Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/6538#issuecomment-1497303467",
+            "p_negative": 0.07042903453111649,
+            "excerpt": "I believe there is no auth with cookies, because Nebula uses . Unless you have updated information on this? My info is at least two months old, I didn't confirm now."
+          },
+          {
+            "id": "issue_comment:1497306168",
+            "at": "2023-04-05T11:05:37Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/6538#issuecomment-1497306168",
+            "p_negative": 0.15445232391357422,
+            "excerpt": "The support ( is currently broken. I think the function is still the old one. Were you planning to update that to the new architecture?"
+          },
+          {
+            "id": "issue_comment:1497309541",
+            "at": "2023-04-05T11:08:33Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/6538#issuecomment-1497309541",
+            "p_negative": 0.4184030294418335,
+            "excerpt": "The unit tests fail for a variety of reasons. I'm in the process of fixing them, but one thing I'm stuck is with the 'download size'. I've seen a parameter for that in someone's PR, but I forgot how to change the expected value here."
+          }
+        ],
+        "final_message_recent": true,
+        "final_trend_window_recent": true,
+        "review_data_uncertain": false
+      },
+      {
+        "actor": "gh:26625259",
+        "login": "std-move",
+        "name": "",
+        "commits": 8,
+        "messages": 45,
+        "last_commit": "2023-09-21T22:20:52Z",
+        "last_activity": "2023-09-21T22:20:52Z",
+        "commit_gap_days": 1113.0481,
+        "all_activity_gap_days": 1113.0481,
+        "cadence": {
+          "eligible": true,
+          "eligible_reason": "Storia osservata sufficiente per la valutazione della frequenza.",
+          "requirements": {
+            "min_active_days": 5,
+            "min_span_days": 90,
+            "min_active_months": 3
+          },
+          "history_active_days": 7,
+          "history_span_days": 753,
+          "history_active_months": 6,
+          "active_days": 7,
+          "span_days": 753,
+          "active_months": 6,
+          "baseline_source": "fullhistory",
+          "baseline_window_days": 365,
+          "baseline_start": "2021-08-29T00:00:00Z",
+          "baseline_end": "2023-09-21T00:00:00Z",
+          "baseline_reason": "La finestra personale recente non soddisfa i requisiti: si conserva la storia completa.",
+          "recent_profile_sufficient": false,
+          "recent_profile": {
+            "active_days": 3,
+            "span_days": 355,
+            "active_months": 3,
+            "sufficient": false
+          },
+          "cadence_supported": true,
+          "baseline_gap_samples": 6,
+          "baseline_completed_gaps_days": [
+            90,
+            18,
+            1,
+            289,
+            152,
+            203
+          ],
+          "median_gap": 121.0,
+          "p90_gap": 246.0,
+          "recent_gap_ratio": null,
+          "absence_threshold": 369.0,
+          "warning_threshold": 246.0
+        },
+        "classification": "candidato_abbandono_con_segnali_negativi",
+        "assessment_status": "determinate",
+        "heuristics": {
+          "H1": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia stagionale insufficiente.",
+            "metrics": {
+              "month": 10,
+              "std_multiplier": 1.0,
+              "minimum_years": 2,
+              "minimum_gaps": 3,
+              "comparable_years": [
+                2021,
+                2022
+              ],
+              "completed_gap_samples": 2,
+              "mean_intercommit_days": 107.6950562169312,
+              "current_commit_gap_days": 1113.048136574074
+            }
+          },
+          "H2": {
+            "available": false,
+            "triggered": null,
+            "reason": "Troppi pochi commit nella finestra precedente per stimare un calo.",
+            "metrics": {
+              "window_days": 30,
+              "recent_commits": 0,
+              "previous_commits": 0,
+              "raw_drop_fraction": null,
+              "minimum_prior_commits": 5,
+              "drop_threshold": 0.5,
+              "baseline_end": "2026-08-09T23:30:11Z",
+              "comparable_years_by_month": {
+                "8": [
+                  2022,
+                  2023
+                ],
+                "9": [
+                  2021,
+                  2022
+                ],
+                "10": [
+                  2021,
+                  2022
+                ]
+              },
+              "expected_previous_commits": 0.0,
+              "expected_recent_commits": 0.12869829002389485
+            }
+          },
+          "H3": {
+            "available": true,
+            "triggered": true,
+            "reason": "Ultimo testo in una PR, senza sostituirlo con un testo precedente se non valutabile.",
+            "metrics": {
+              "threshold": 0.15,
+              "p_negative": 0.23336604237556458,
+              "predicted_label": "neutral",
+              "p_neutral": 0.7426171898841858,
+              "p_positive": 0.024016834795475006,
+              "message_at": "2023-09-21T17:56:06Z",
+              "age_at_anchor_days": 0.18386574074074075,
+              "url": "https://github.com/yt-dlp/yt-dlp/pull/7910#issuecomment-1730047637"
+            }
+          },
+          "H4": {
+            "available": true,
+            "triggered": false,
+            "reason": "Condizioni non soddisfatte: l’aumento è inferiore alla soglia; le medie non crescono in modo coerente; le ultime finestre non sono tutte sopra la soglia negativa.",
+            "metrics": {
+              "anchor": "2023-09-21T22:20:52Z",
+              "messages": 9,
+              "required_messages": 9,
+              "coverage": 1.0,
+              "rolling_window": 3,
+              "stable_windows_required": 2,
+              "negative_means": [
+                0.09012586406121652,
+                0.11410756409168243,
+                0.08371407352387905,
+                0.1141784346352021,
+                0.0991923591742913,
+                0.17064786205689111,
+                0.1715559040506681
+              ],
+              "latest_message_at": "2023-09-21T17:56:06Z",
+              "last_window_start_at": "2023-09-20T13:59:25Z",
+              "last_window_age_days": 1.3482291666666666,
+              "delta": 0.08143003998945157,
+              "delta_threshold": 0.2,
+              "negative_threshold": 0.6,
+              "max_age_days": 180
+            }
+          },
+          "H5": {
+            "available": false,
+            "triggered": null,
+            "reason": "Pochi commit recenti per valutare l'isolamento durante un'attività tecnica consistente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2023-09-21T22:20:52Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2023-08-22T22:20:52Z",
+              "window_end": "2023-09-21T22:20:52Z",
+              "window_days": 30,
+              "recent_commits": 2,
+              "outgoing_pr_communications": 13,
+              "mature_recent_prs": 0,
+              "unresponded_recent_prs": 0,
+              "unresponded_recent_share": null,
+              "low_outgoing": false,
+              "isolated_prs": false,
+              "min_commits": 5,
+              "max_outgoing": 2,
+              "min_prs": 3,
+              "unresponded_threshold": 0.5
+            }
+          },
+          "H6": {
+            "available": false,
+            "triggered": null,
+            "reason": "PR mature insufficienti per stimare il tempo di risposta o le quote di mancata risposta.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2023-09-21T22:20:52Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2023-03-25T22:20:52Z",
+              "window_end": "2023-09-21T22:20:52Z",
+              "min_prs": 3,
+              "immature_prs_excluded": 0,
+              "history_days": 180,
+              "maturity_days": 14,
+              "mature_prs": 2,
+              "unknown_response_prs": 0,
+              "uncertain_pr_states": 0,
+              "unresponded_prs": 0,
+              "unresponded_share": 0.0,
+              "responded_prs": 2,
+              "median_first_response_days": 14.348321759259258,
+              "closed_prs": 2,
+              "closed_without_merge": 0,
+              "closed_unmerged_share": 0.0,
+              "slow_response": false,
+              "often_ignored": false,
+              "often_unmerged": false,
+              "first_response_threshold_days": 7,
+              "unresponded_threshold": 0.5,
+              "unmerged_threshold": 0.5
+            }
+          },
+          "H7": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia di interazioni o attività tecnica prima del possibile calo insufficiente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2023-09-21T22:20:52Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2023-01-24T22:20:52Z",
+              "window_end": "2023-09-21T22:20:52Z",
+              "peak_start": "2023-07-23T22:20:52Z",
+              "peak_end": "2023-08-22T22:20:52Z",
+              "decline_start": "2023-08-22T22:20:52Z",
+              "decline_end": "2023-09-21T22:20:52Z",
+              "min_baseline_incoming": 3,
+              "min_peak_commits": 5,
+              "window_days": 30,
+              "baseline_days": 180,
+              "baseline_incoming": 31,
+              "baseline_incoming_per_window": 5.166666666666667,
+              "peak_incoming": 5,
+              "incoming_ratio": 0.9677419354838709,
+              "peak_window_commits": 0,
+              "recent_commits": 2,
+              "commit_fraction_after_peak": null,
+              "incoming_ratio_threshold": 2.0,
+              "min_peak_incoming": 10,
+              "max_commit_fraction": 0.5
+            }
+          }
+        },
+        "social_reference": {
+          "mode": "retrospective",
+          "anchor": "2023-09-21T22:20:52Z",
+          "observed_until": "2026-10-08T23:30:11Z",
+          "anchor_determinable": true,
+          "recent_start_exclusive": "2023-08-22T22:20:52Z",
+          "recent_end_inclusive": "2023-09-21T22:20:52Z",
+          "overload_peak_start_exclusive": "2023-07-23T22:20:52Z",
+          "overload_peak_end_inclusive": "2023-08-22T22:20:52Z",
+          "overload_baseline_start_exclusive": "2023-01-24T22:20:52Z",
+          "overload_baseline_end_inclusive": "2023-07-23T22:20:52Z",
+          "pr_history_start_exclusive": "2023-03-25T22:20:52Z",
+          "response_observation_end": "2023-09-21T22:20:52Z",
+          "response_policy": "Only responses by anchor; PR age must be at least maturity_days. Later responses and immature PRs cannot prove silence at the anchor.",
+          "h7_policy": "Peak and decline precede anchor; current absence is not counted again."
+        },
+        "evidence": [
+          {
+            "id": "pull_request:1481753379",
+            "at": "2023-08-20T10:44:49Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7910",
+            "p_negative": 0.014894084073603153,
+            "excerpt": "[NovaEmbed] Fix extractor (handle new player) ### Description of your *pull request* and other information Fixes NovaEmbed extractor. Their site seems to have been updated to use a new player, so I've made the necessary changes to make the extractor work again. <details open><summary>Template</summary> ### Before submitting a *pull request* make sure you have: - [x] At least skimmed through contributing guidelines including yt-dlp coding conventions - [x] Searched the bugtracker for similar pull requests - [x] Checked the code with flake8 and ran relevant tests ### In order to be accepted and merged into yt-dlp each piece of code must be in public domain or released under Unlicense. Check all of the following options that apply: - [x] I am the original author of this code and I am willing "
+          },
+          {
+            "id": "review_comment:1331368406",
+            "at": "2023-09-20T09:46:12Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7910#discussion_r1331368406",
+            "p_negative": 0.1162346750497818,
+            "excerpt": "Ever since the player update, this code path has not been used. I have not archived old page sources but pretty sure there was a reason for the complexity. Would not modify this in case Nova reverted to the old player - it was known to work."
+          },
+          {
+            "id": "review_comment:1331370082",
+            "at": "2023-09-20T09:47:32Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7910#discussion_r1331370082",
+            "p_negative": 0.1392488330602646,
+            "excerpt": "I have just removed the super old code - it's likely it has not been used for over 3 years so there is little point in keeping it imo. However, I kept the last version as a fallback."
+          },
+          {
+            "id": "issue_comment:1727379423",
+            "at": "2023-09-20T09:54:01Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7910#issuecomment-1727379423",
+            "p_negative": 0.08683918416500092,
+            "excerpt": "Thanks for the review - I have tried to address your comments. As to the super old code path, it has been removed - it is very unlikely to be used in the future and makes the code harder to read/maintain. This is the sensible decision at this point imo. The relatively recently used player regex has been kept in case Nova decides to revert their changes. Please review the code again."
+          },
+          {
+            "id": "issue_comment:1727421204",
+            "at": "2023-09-20T10:21:17Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7216#issuecomment-1727421204",
+            "p_negative": 0.02505420334637165,
+            "excerpt": "Thanks for the suggestion, backreferences totally escaped me - they really simplify the code. Also added simple tests for map/array constructor conversion as suggested. Please review the changes again."
+          },
+          {
+            "id": "review_comment:1331532887",
+            "at": "2023-09-20T12:08:45Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7216#discussion_r1331532887",
+            "p_negative": 0.2306419163942337,
+            "excerpt": "This does not work. Neither does because the default pattern only accepts JSON objects, but what the page contains is an array. I can (and have done) this:"
+          },
+          {
+            "id": "review_comment:1331681827",
+            "at": "2023-09-20T13:59:25Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7216#discussion_r1331681827",
+            "p_negative": 0.041880957782268524,
+            "excerpt": "Yes, it does, but I'd like to keep the regex non-greedy because if there were multiple scripts on the same line, the contents of both (+ the mark-up) could be matched, with the end_pattern matching the end of the second one. Also I do not particularly think we need to specify the array brackets - maybe it could even be useful if they changed it to an object and the code happened to work (though unlikely, but I do not see what using these brackets brings us - the match is already well defined and anchored)."
+          },
+          {
+            "id": "review_comment:1332040523",
+            "at": "2023-09-20T18:41:18Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7216#discussion_r1332040523",
+            "p_negative": 0.23942071199417114,
+            "excerpt": "Alright, did not know about LenientJSONDecoder, will trust that it works. Currently your changes work, I've tested it before committing. I am aware of catastrophic backtracking but with that specific regex I cannot think of an input that would be problematic, even a deliberately malicious one. Maybe my lack of imagination, if you can think of one, I would love an example (just curious). I mean it would if the first value in the object that met the condition was our video id, right? Though not sure about iteration order here (not sure if it is the original one or a random one). EDIT: should respect the original order since Python 3.7 I guess"
+          },
+          {
+            "id": "issue_comment:1730047637",
+            "at": "2023-09-21T17:56:06Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/7910#issuecomment-1730047637",
+            "p_negative": 0.23336604237556458,
+            "excerpt": "Yeah, it should fix #8025, but there is a caveat. If is not specified, I can't even download the page where the extraction should occur: This is with - it might work with older OpenSSLs, not sure. With I am able to download stuff just fine. So unfortunately for the regular user it might not work w/o this flag."
+          }
+        ],
+        "final_message_recent": true,
+        "final_trend_window_recent": true,
+        "review_data_uncertain": false
+      },
+      {
+        "actor": "gh:74418100",
+        "login": "subrat-lima",
+        "name": "",
+        "commits": 11,
+        "messages": 98,
+        "last_commit": "2026-01-27T12:22:55Z",
+        "last_activity": "2026-01-27T12:22:55Z",
+        "commit_gap_days": 254.4634,
+        "all_activity_gap_days": 254.4634,
+        "cadence": {
+          "eligible": true,
+          "eligible_reason": "Storia osservata sufficiente per la valutazione della frequenza.",
+          "requirements": {
+            "min_active_days": 5,
+            "min_span_days": 90,
+            "min_active_months": 3
+          },
+          "history_active_days": 9,
+          "history_span_days": 442,
+          "history_active_months": 6,
+          "active_days": 7,
+          "span_days": 309,
+          "active_months": 4,
+          "baseline_source": "recent365",
+          "baseline_window_days": 365,
+          "baseline_start": "2025-03-24T00:00:00Z",
+          "baseline_end": "2026-01-27T00:00:00Z",
+          "baseline_reason": "La finestra personale recente soddisfa i requisiti della frequenza.",
+          "recent_profile_sufficient": true,
+          "recent_profile": {
+            "active_days": 7,
+            "span_days": 309,
+            "active_months": 4,
+            "sufficient": true
+          },
+          "cadence_supported": true,
+          "baseline_gap_samples": 6,
+          "baseline_completed_gaps_days": [
+            13,
+            35,
+            9,
+            227,
+            17,
+            8
+          ],
+          "median_gap": 15.0,
+          "p90_gap": 131.0,
+          "recent_gap_ratio": null,
+          "absence_threshold": 196.5,
+          "warning_threshold": 131.0
+        },
+        "classification": "candidato_abbandono_con_segnali_negativi",
+        "assessment_status": "determinate",
+        "heuristics": {
+          "H1": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia stagionale insufficiente.",
+            "metrics": {
+              "month": 10,
+              "std_multiplier": 1.0,
+              "minimum_years": 2,
+              "minimum_gaps": 3,
+              "comparable_years": [
+                2025
+              ],
+              "completed_gap_samples": 1,
+              "mean_intercommit_days": 44.17184837962963,
+              "current_commit_gap_days": 254.46337962962963
+            }
+          },
+          "H2": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia stagionale insufficiente.",
+            "metrics": {
+              "window_days": 30,
+              "recent_commits": 0,
+              "previous_commits": 0,
+              "raw_drop_fraction": null,
+              "minimum_prior_commits": 5,
+              "drop_threshold": 0.5,
+              "baseline_end": "2026-08-09T23:30:11Z",
+              "comparable_years_by_month": {
+                "8": [
+                  2025
+                ],
+                "9": [
+                  2025
+                ],
+                "10": [
+                  2025
+                ]
+              }
+            }
+          },
+          "H3": {
+            "available": true,
+            "triggered": true,
+            "reason": "Ultimo testo in una PR, senza sostituirlo con un testo precedente se non valutabile.",
+            "metrics": {
+              "threshold": 0.15,
+              "p_negative": 0.25369006395339966,
+              "predicted_label": "neutral",
+              "p_neutral": 0.7043258547782898,
+              "p_positive": 0.04198404774069786,
+              "message_at": "2026-01-19T17:20:59Z",
+              "age_at_anchor_days": 7.793009259259259,
+              "url": "https://github.com/yt-dlp/yt-dlp/pull/15631#discussion_r2705603281"
+            }
+          },
+          "H4": {
+            "available": false,
+            "triggered": null,
+            "reason": "Servono tutti i messaggi richiesti, in ordine, e un sentiment utilizzabile per ciascuno; la sequenza osservata non soddisfa questi requisiti.",
+            "metrics": {
+              "anchor": "2026-01-27T12:22:55Z",
+              "messages": 3,
+              "required_messages": 9,
+              "coverage": 1.0,
+              "rolling_window": 3,
+              "stable_windows_required": 2,
+              "negative_means": [
+                0.09719180998702844
+              ],
+              "latest_message_at": "2026-01-19T17:20:59Z",
+              "last_window_start_at": "2026-01-09T14:44:00Z",
+              "last_window_age_days": 17.902025462962964,
+              "delta": null,
+              "delta_threshold": 0.2,
+              "negative_threshold": 0.6,
+              "max_age_days": 180
+            }
+          },
+          "H5": {
+            "available": false,
+            "triggered": null,
+            "reason": "Pochi commit recenti per valutare l'isolamento durante un'attività tecnica consistente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2026-01-27T12:22:55Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2025-12-28T12:22:55Z",
+              "window_end": "2026-01-27T12:22:55Z",
+              "window_days": 30,
+              "recent_commits": 3,
+              "outgoing_pr_communications": 5,
+              "mature_recent_prs": 0,
+              "unresponded_recent_prs": 0,
+              "unresponded_recent_share": null,
+              "low_outgoing": false,
+              "isolated_prs": false,
+              "min_commits": 5,
+              "max_outgoing": 2,
+              "min_prs": 3,
+              "unresponded_threshold": 0.5
+            }
+          },
+          "H6": {
+            "available": false,
+            "triggered": null,
+            "reason": "PR mature insufficienti per stimare il tempo di risposta o le quote di mancata risposta.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2026-01-27T12:22:55Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2025-07-31T12:22:55Z",
+              "window_end": "2026-01-27T12:22:55Z",
+              "min_prs": 3,
+              "immature_prs_excluded": 1,
+              "history_days": 180,
+              "maturity_days": 14,
+              "mature_prs": 0,
+              "unknown_response_prs": 0,
+              "uncertain_pr_states": 0,
+              "unresponded_prs": 0,
+              "unresponded_share": null,
+              "responded_prs": 0,
+              "median_first_response_days": null,
+              "closed_prs": 0,
+              "closed_without_merge": 0,
+              "closed_unmerged_share": null,
+              "slow_response": false,
+              "often_ignored": false,
+              "often_unmerged": false,
+              "first_response_threshold_days": 7,
+              "unresponded_threshold": 0.5,
+              "unmerged_threshold": 0.5
+            }
+          },
+          "H7": {
+            "available": false,
+            "triggered": null,
+            "reason": "Storia di interazioni o attività tecnica prima del possibile calo insufficiente.",
+            "metrics": {
+              "reference_mode": "retrospective",
+              "reference_at": "2026-01-27T12:22:55Z",
+              "observation_at": "2026-10-08T23:30:11Z",
+              "anchor_determinable": true,
+              "window_start": "2025-06-01T12:22:55Z",
+              "window_end": "2026-01-27T12:22:55Z",
+              "peak_start": "2025-11-28T12:22:55Z",
+              "peak_end": "2025-12-28T12:22:55Z",
+              "decline_start": "2025-12-28T12:22:55Z",
+              "decline_end": "2026-01-27T12:22:55Z",
+              "min_baseline_incoming": 3,
+              "min_peak_commits": 5,
+              "window_days": 30,
+              "baseline_days": 180,
+              "baseline_incoming": 0,
+              "baseline_incoming_per_window": 0.0,
+              "peak_incoming": 23,
+              "incoming_ratio": null,
+              "peak_window_commits": 0,
+              "recent_commits": 3,
+              "commit_fraction_after_peak": null,
+              "incoming_ratio_threshold": 2.0,
+              "min_peak_incoming": 10,
+              "max_commit_fraction": 0.5
+            }
+          }
+        },
+        "social_reference": {
+          "mode": "retrospective",
+          "anchor": "2026-01-27T12:22:55Z",
+          "observed_until": "2026-10-08T23:30:11Z",
+          "anchor_determinable": true,
+          "recent_start_exclusive": "2025-12-28T12:22:55Z",
+          "recent_end_inclusive": "2026-01-27T12:22:55Z",
+          "overload_peak_start_exclusive": "2025-11-28T12:22:55Z",
+          "overload_peak_end_inclusive": "2025-12-28T12:22:55Z",
+          "overload_baseline_start_exclusive": "2025-06-01T12:22:55Z",
+          "overload_baseline_end_inclusive": "2025-11-28T12:22:55Z",
+          "pr_history_start_exclusive": "2025-07-31T12:22:55Z",
+          "response_observation_end": "2026-01-27T12:22:55Z",
+          "response_policy": "Only responses by anchor; PR age must be at least maturity_days. Later responses and immature PRs cannot prove silence at the anchor.",
+          "h7_policy": "Peak and decline precede anchor; current absence is not counted again."
+        },
+        "evidence": [
+          {
+            "id": "review_comment:2676448537",
+            "at": "2026-01-09T14:44:00Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/13226#discussion_r2676448537",
+            "p_negative": 0.021729648113250732,
+            "excerpt": "I've made the suggested changes. Thanks."
+          },
+          {
+            "id": "pull_request:3188239181",
+            "at": "2026-01-19T15:30:28Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/15631",
+            "p_negative": 0.01615571789443493,
+            "excerpt": "[ie/cbc] fix cbc extractor Updates in the pull request: - Fix CBCPlayerIE (as suggested by bashonly) - Improve CBCIE - Minor test cases clean ups Fixes #15584 <details open><summary>Template</summary> ### Before submitting a *pull request* make sure you have: - [x] At least skimmed through contributing guidelines including yt-dlp coding conventions - [x] Searched the bugtracker for similar pull requests ### In order to be accepted and merged into yt-dlp each piece of code must be in public domain or released under Unlicense. Check those that apply and remove the others: - [x] I am the original author of the code in this PR, and I am willing to release it under Unlicense - [ ] I am not the original author of the code in this PR, but it is in the public domain or released under Unlicense (pr"
+          },
+          {
+            "id": "review_comment:2705603281",
+            "at": "2026-01-19T17:20:59Z",
+            "url": "https://github.com/yt-dlp/yt-dlp/pull/15631#discussion_r2705603281",
+            "p_negative": 0.25369006395339966,
+            "excerpt": "Well, there's not specific reason, as the title has changed, thought changing to regex to avoid future inconvenience, but again, yes, I missed the proper code."
+          }
+        ],
+        "final_message_recent": true,
+        "final_trend_window_recent": false,
+        "review_data_uncertain": false
+      }
+    ],
+    "sensitivity_h3_fixed_other_rules": [
+      {
+        "threshold": 0.15,
+        "candidates": 3,
+        "accounts": [
+          "hheimbuerger",
+          "std-move",
+          "subrat-lima"
+        ]
+      },
+      {
+        "threshold": 0.3,
+        "candidates": 1,
+        "accounts": [
+          "hheimbuerger"
+        ]
+      },
+      {
+        "threshold": 0.5,
+        "candidates": 0,
+        "accounts": []
+      },
+      {
+        "threshold": 0.7,
+        "candidates": 0,
+        "accounts": []
+      }
+    ],
+    "cohort_baselines": {
+      "recent365": 61,
+      "fullhistory": 48
+    },
+    "heuristics": {
+      "H1": {
+        "available": 44,
+        "active": 27,
+        "not_available": 65
+      },
+      "H2": {
+        "available": 1,
+        "active": 1,
+        "not_available": 108
+      },
+      "H3": {
+        "available": 71,
+        "active": 9,
+        "not_available": 38
+      },
+      "H4": {
+        "available": 11,
+        "active": 0,
+        "not_available": 98
+      },
+      "H5": {
+        "available": 6,
+        "active": 3,
+        "not_available": 103
+      },
+      "H6": {
+        "available": 20,
+        "active": 6,
+        "not_available": 89
+      },
+      "H7": {
+        "available": 3,
+        "active": 0,
+        "not_available": 106
+      }
+    },
+    "artifact_hashes": {
+      "esperimento.json": "71a26fec9e420874208d598fda7bdc263391f1da5e3591cdf45ceacb6a43dc59",
+      "03_dataset.json": "07e71140bfacf27b56aa28ddcaea71bb626ec65b3e179a7b07fd52e2416839b5",
+      "04_tempi.json": "04419aadfcb2606419d518a543cca42bee52f7fd7794fecccbefd19d113b393c",
+      "05_sentiment.json": "b84f979a9e55a66101bf8037c2dae81ee24089cbfe4ca09a709900dc869e2458",
+      "06_interazioni.json": "31aa2c6908d5ecc73fbc7a5ab1d396ecc301b895d83fc46ef83fe568d932cc64",
+      "07_risultati.json": "b6d7ca69d96e8715df3dd4b3eb187f04f3be7e9290ba3abf27aa8419915d3eef"
+    },
+    "parameters": {
+      "history_days": 365,
+      "min_active_days": 5,
+      "min_history_span": 90,
+      "min_absence": 90,
+      "gap_multiplier": 3.0,
+      "slowdown_ratio": 2.0,
+      "recent_days": 30,
+      "min_identity_coverage": 0.8,
+      "season_min_years": 2,
+      "seasonal_gap_min_samples": 3,
+      "seasonal_std_multiplier": 1.0,
+      "slowdown_window_days": 30,
+      "slowdown_min_prior_commits": 5,
+      "slowdown_drop_fraction": 0.5,
+      "social_window_days": 30,
+      "social_baseline_days": 180,
+      "social_pr_history_days": 180,
+      "social_min_commits": 5,
+      "social_max_outgoing": 2,
+      "social_min_prs": 3,
+      "social_response_delay_days": 7,
+      "social_ignore_days": 14,
+      "social_ignored_share": 0.5,
+      "social_closed_unmerged_share": 0.5,
+      "social_overload_min_incoming": 10,
+      "social_overload_min_baseline": 3,
+      "social_overload_ratio": 2.0,
+      "social_slowdown_fraction": 0.5,
+      "final_negative_threshold": 0.15,
+      "trend_messages": 9,
+      "trend_window": 3,
+      "trend_delta": 0.2,
+      "trend_negative_threshold": 0.6,
+      "trend_stable_windows": 2,
+      "trend_max_age_days": 180
+    },
+    "collection": {
+      "repository": "yt-dlp/yt-dlp",
+      "observed_until": "2026-10-08T23:30:11Z",
+      "head_sha": "51bab8a0116f4d8004c315706d809782607d5847",
+      "branch": "master",
+      "private": false,
+      "repo_archived": false,
+      "collected_at": "2026-10-09T13:21:53Z",
+      "complete": true,
+      "network_requests": 243,
+      "cache_hits": 0,
+      "time_basis": "committer_date, non data di push; solo storia raggiungibile dallo SHA congelato",
+      "complete_in_declared_scope": true,
+      "complete_except_missing_reviews": true,
+      "review_gaps": [],
+      "review_coverage": {
+        "pull_requests_total": 4926,
+        "pull_requests_complete": 4926,
+        "pull_requests_with_gaps": 0,
+        "known_reviews": 15875,
+        "missing_reviews": 0
+      },
+      "unresolved_commits": 2146,
+      "deleted_user_artifacts": 143,
+      "reviews": "all",
+      "scope": "Commit ramo principale; issue, PR, commenti e review visibili al token",
+      "excluded_channels": [
+        "Discussions",
+        "mailing list",
+        "JIRA",
+        "commit comments",
+        "reactions",
+        "notification/review-request history",
+        "coauthor trailers",
+        "unmerged commits",
+        "deleted/inaccessible artifacts"
+      ],
+      "historical_limit": "Testi modificati dopo T esclusi; riaperture PR e notifiche non ricostruite"
+    }
+  }
+}

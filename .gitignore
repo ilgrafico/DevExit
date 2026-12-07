@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+codice/models/
+codice/esperimenti/
+codice/versioni/
+.DS_Store
+Thumbs.db
